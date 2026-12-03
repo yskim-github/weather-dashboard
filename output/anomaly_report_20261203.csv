@@ -1,0 +1,48 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261203,RDA,540814A001,순천시 주암면,TA_AVG,-0.2,"Exceeds 3.5 Sigma (Mean: 11.0, Std: 2.7)",Statistical Outlier
+20261203,RDA,540814A001,순천시 주암면,TA_MAX,-0.2,"Exceeds 3.5 Sigma (Mean: 16.1, Std: 3.0)",Statistical Outlier
+20261203,RDA,516821A001,곡성군 오곡면,WS_AVG,7.02,"Exceeds 3.5 Sigma (Mean: 1.4, Std: 1.2)",Statistical Outlier
+20261203,RDA,539823A001,진도군 군내면,WS_AVG,10.3,"Exceeds 3.5 Sigma (Mean: 1.4, Std: 1.2)",Statistical Outlier
+20261203,RDA,548912A001,고흥군 풍양면,HM_AVG,0.1,"Exceeds 3.5 Sigma (Mean: 81.4, Std: 13.7)",Statistical Outlier
+20261203,RDA,542805A001,구례군 구례읍,HM_AVG,3.1,"Exceeds 3.5 Sigma (Mean: 81.4, Std: 13.7)",Statistical Outlier
+20261203,RDA,536824B002,해남군 옥천면,HM_AVG,7.9,"Exceeds 3.5 Sigma (Mean: 81.4, Std: 13.7)",Statistical Outlier
+20261203,RDA,052546F018,사천시 송포동,HM_AVG,19.0,"Exceeds 3.5 Sigma (Mean: 81.4, Std: 13.7)",Statistical Outlier
+20261203,AWS,189,189,TA_MIN,14.8,Differs from 5 nearest neighbors by 4.9 (Neighbor Mean: 10.2),Spatial Outlier
+20261203,AWS,305,305,TA_MIN,10.7,Differs from 5 nearest neighbors by 7.0 (Neighbor Mean: 3.9),Spatial Outlier
+20261203,AWS,316,316,TA_MIN,1.2,Differs from 5 nearest neighbors by 5.0 (Neighbor Mean: 2.1),Spatial Outlier
+20261203,AWS,377,377,TA_MIN,-1.5,Differs from 5 nearest neighbors by 5.0 (Neighbor Mean: 3.7),Spatial Outlier
+20261203,AWS,435,435,TA_MIN,4.9,Differs from 5 nearest neighbors by 5.0 (Neighbor Mean: 0.4),Spatial Outlier
+20261203,AWS,514,514,TA_MIN,0.5,Differs from 5 nearest neighbors by 4.9 (Neighbor Mean: 5.5),Spatial Outlier
+20261203,AWS,636,636,TA_MIN,-1.6,Differs from 5 nearest neighbors by 4.5 (Neighbor Mean: 3.8),Spatial Outlier
+20261203,AWS,659,659,TA_MIN,1.3,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: 1.9),Spatial Outlier
+20261203,AWS,695,695,TA_MIN,-0.9,Differs from 5 nearest neighbors by 5.6 (Neighbor Mean: 0.3),Spatial Outlier
+20261203,AWS,719,719,TA_MIN,0.0,Differs from 5 nearest neighbors by 5.1 (Neighbor Mean: 5.1),Spatial Outlier
+20261203,AWS,720,720,TA_MIN,0.0,Differs from 5 nearest neighbors by 6.2 (Neighbor Mean: 6.3),Spatial Outlier
+20261203,AWS,721,721,TA_MIN,0.0,Differs from 5 nearest neighbors by 7.7 (Neighbor Mean: 7.7),Spatial Outlier
+20261203,AWS,722,722,TA_MIN,0.0,Differs from 5 nearest neighbors by 5.3 (Neighbor Mean: 6.0),Spatial Outlier
+20261203,AWS,723,723,TA_MIN,0.0,Differs from 5 nearest neighbors by 7.0 (Neighbor Mean: 7.1),Spatial Outlier
+20261203,AWS,724,724,TA_MIN,0.0,Differs from 5 nearest neighbors by 5.8 (Neighbor Mean: 5.9),Spatial Outlier
+20261203,AWS,725,725,TA_MIN,0.0,Differs from 5 nearest neighbors by 10.4 (Neighbor Mean: 10.5),Spatial Outlier
+20261203,AWS,726,726,TA_MIN,0.0,Differs from 5 nearest neighbors by 11.0 (Neighbor Mean: 11.1),Spatial Outlier
+20261203,AWS,727,727,TA_MIN,0.0,Differs from 5 nearest neighbors by 6.5 (Neighbor Mean: 9.2),Spatial Outlier
+20261203,AWS,753,753,TA_MIN,2.0,Differs from 5 nearest neighbors by 5.2 (Neighbor Mean: 13.5),Spatial Outlier
+20261203,AWS,796,796,TA_MIN,10.6,Differs from 5 nearest neighbors by 7.2 (Neighbor Mean: 3.7),Spatial Outlier
+20261203,AWS,855,855,TA_MIN,13.0,Differs from 5 nearest neighbors by 4.5 (Neighbor Mean: 8.5),Spatial Outlier
+20261203,AWS,898,898,TA_MIN,15.3,Differs from 5 nearest neighbors by 4.7 (Neighbor Mean: 10.6),Spatial Outlier
+20261203,AWS,958,958,TA_MIN,9.4,Differs from 5 nearest neighbors by 5.0 (Neighbor Mean: 4.5),Spatial Outlier
+20261203,AWS,963,963,TA_MIN,0.0,Differs from 5 nearest neighbors by 11.5 (Neighbor Mean: 11.6),Spatial Outlier
+20261203,AWS,967,967,TA_MIN,6.3,Differs from 5 nearest neighbors by 4.5 (Neighbor Mean: 2.2),Spatial Outlier
+20261203,AWS,974,974,TA_MIN,0.0,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: 4.9),Spatial Outlier
+20261203,AWS,980,980,TA_MIN,0.0,Differs from 5 nearest neighbors by 13.1 (Neighbor Mean: 13.9),Spatial Outlier
+20261203,AWS,984,984,TA_MIN,0.0,Differs from 5 nearest neighbors by 11.3 (Neighbor Mean: 11.5),Spatial Outlier
+20261203,RDA,689861A001,울주군 청량읍,TA_MIN,5.8,Differs from 5 nearest neighbors by 5.2 (Neighbor Mean: 11.3),Spatial Outlier
+20261203,RDA,409871A001,옹진군 영흥면,TA_MIN,8.2,Differs from 5 nearest neighbors by 4.5 (Neighbor Mean: 3.7),Spatial Outlier
+20261203,RDA,390874A001,제천시 봉양읍,HM_AVG,58.9,Differs from 5 nearest neighbors by 28.5 (Neighbor Mean: 87.4),Spatial Outlier
+20261203,RDA,590834E001,남원시 운봉읍,HM_AVG,91.4,Differs from 5 nearest neighbors by 21.0 (Neighbor Mean: 70.4),Spatial Outlier
+20261203,RDA,526821A001,영암군 덕진면,HM_AVG,88.5,Differs from 5 nearest neighbors by 22.0 (Neighbor Mean: 66.5),Spatial Outlier
+20261203,RDA,546804B001,보성군 보성읍,HM_AVG,88.6,Differs from 5 nearest neighbors by 21.8 (Neighbor Mean: 66.8),Spatial Outlier
+20261203,RDA,667831A001,하동군 적량면,HM_AVG,85.7,Differs from 5 nearest neighbors by 21.0 (Neighbor Mean: 64.7),Spatial Outlier
+20261203,RDA,063605F004,서귀포 신효동,HM_AVG,50.8,Differs from 5 nearest neighbors by 23.7 (Neighbor Mean: 74.5),Spatial Outlier
+20261203,RDA,570802A001,익산시 함열읍,SI_DAY,12.74,Differs from 5 nearest neighbors by 8.7 (Neighbor Mean: 4.0),Spatial Outlier
+20261203,RDA,621100A001,김해시 전하동,SI_DAY,31.17,Differs from 5 nearest neighbors by 24.3 (Neighbor Mean: 6.9),Spatial Outlier
+20261203,RDA,699946A001,서귀포 하례리,SS_DAY,6.816666666666666,Differs from 5 nearest neighbors by 5.3 (Neighbor Mean: 1.5),Spatial Outlier
