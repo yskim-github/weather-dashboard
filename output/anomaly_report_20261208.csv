@@ -1,0 +1,3 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261208,AWS,870,870,TA_MIN,5.7,"Exceeds 3.5 Sigma (Mean: 8.5, Std: 1.9)",Statistical Outlier
+20261208,AWS,965,965,TA_MIN,5.5,"Exceeds 3.5 Sigma (Mean: 8.5, Std: 1.9)",Statistical Outlier
