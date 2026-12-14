@@ -1,4 +1,5 @@
 ﻿Date,Tmax_RMSE,Tmin_RMSE,Tavg_RMSE,Solar_Rad_RMSE,Sunshine_RMSE,U_max_RMSE,Wind_3m_RMSE,Wind_10m_RMSE,Precipitation_RMSE,Humidity_RMSE,Tmax_MAE,Tmin_MAE,Tavg_MAE,Solar_Rad_MAE,Sunshine_MAE,U_max_MAE,Wind_3m_MAE,Wind_10m_MAE,Precipitation_MAE,Humidity_MAE,Wind_Max_3m_RMSE,Wind_Max_3m_MAE
+20261214,,,,,,,,,,,,,,,,,,,,,,
 20261213,,,,,,,,,,,,,,,,,,,,,,
 20261212,0.766,1.177,1.051,2.281,3.473,1.861,0.45,0.643,0.67,7.074,0.558,0.947,0.849,1.573,3.283,1.201,0.349,0.494,0.194,5.394,1.861,1.201
 20261211,0.732,1.364,0.793,1.527,2.176,1.931,0.544,0.79,2.777,5.236,0.56,1.035,0.642,1.181,1.732,1.282,0.408,0.557,0.689,4.306,1.931,1.282
