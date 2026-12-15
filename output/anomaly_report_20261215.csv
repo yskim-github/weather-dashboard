@@ -1,0 +1,2 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261215,AWS,553,553,TA_MAX,3.2,"Exceeds 3.5 Sigma (Mean: 9.2, Std: 1.7)",Statistical Outlier
