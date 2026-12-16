@@ -1,0 +1,8 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261216,AWS,867,867,TA_MAX,6.4,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,868,868,TA_MAX,7.8,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,869,869,TA_MAX,8.2,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,870,870,TA_MAX,6.0,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,871,871,TA_MAX,5.4,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,960,960,TA_MAX,15.5,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
+20261216,AWS,965,965,TA_MAX,5.4,"Exceeds 3.5 Sigma (Mean: 8.7, Std: 1.9)",Statistical Outlier
