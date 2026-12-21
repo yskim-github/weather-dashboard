@@ -1,0 +1,3 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261221,AWS,919,919,TA_MAX,1.5,Differs from 5 nearest neighbors by 6.3 (Neighbor Mean: 8.0),Spatial Outlier
+20261221,AWS,695,695,TA_MIN,-8.5,Differs from 5 nearest neighbors by 5.7 (Neighbor Mean: -7.3),Spatial Outlier
