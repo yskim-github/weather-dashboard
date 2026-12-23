@@ -1,0 +1,20 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261223,AWS,189,189,TA_MAX,15.3,"Exceeds 3.5 Sigma (Mean: 9.4, Std: 1.7)",Statistical Outlier
+20261223,AWS,151,151,TA_MIN,-2.7,Differs from 5 nearest neighbors by 4.7 (Neighbor Mean: 2.1),Spatial Outlier
+20261223,AWS,175,175,TA_MIN,3.1,Differs from 5 nearest neighbors by 6.2 (Neighbor Mean: -0.0),Spatial Outlier
+20261223,AWS,315,315,TA_MIN,-1.3,Differs from 5 nearest neighbors by 5.9 (Neighbor Mean: -0.1),Spatial Outlier
+20261223,AWS,316,316,TA_MIN,-0.5,Differs from 5 nearest neighbors by 6.1 (Neighbor Mean: -0.7),Spatial Outlier
+20261223,AWS,350,350,TA_MIN,-5.8,Differs from 5 nearest neighbors by 4.7 (Neighbor Mean: 2.9),Spatial Outlier
+20261223,AWS,377,377,TA_MIN,-2.3,Differs from 5 nearest neighbors by 4.7 (Neighbor Mean: 2.6),Spatial Outlier
+20261223,AWS,659,659,TA_MIN,-1.4,Differs from 5 nearest neighbors by 5.4 (Neighbor Mean: -1.4),Spatial Outlier
+20261223,AWS,682,682,TA_MIN,-3.9,Differs from 5 nearest neighbors by 5.7 (Neighbor Mean: -2.6),Spatial Outlier
+20261223,AWS,694,694,TA_MIN,0.9,Differs from 5 nearest neighbors by 5.3 (Neighbor Mean: 0.0),Spatial Outlier
+20261223,AWS,695,695,TA_MIN,-3.4,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: -1.4),Spatial Outlier
+20261223,AWS,724,724,TA_MIN,9.2,Differs from 5 nearest neighbors by 6.7 (Neighbor Mean: 2.5),Spatial Outlier
+20261223,AWS,726,726,TA_MIN,10.8,Differs from 5 nearest neighbors by 4.7 (Neighbor Mean: 6.2),Spatial Outlier
+20261223,AWS,790,790,TA_MIN,4.2,Differs from 5 nearest neighbors by 5.4 (Neighbor Mean: -0.4),Spatial Outlier
+20261223,AWS,851,851,TA_MIN,-4.3,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: 1.1),Spatial Outlier
+20261223,AWS,855,855,TA_MIN,10.2,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: 5.4),Spatial Outlier
+20261223,AWS,933,933,TA_MIN,-3.0,Differs from 5 nearest neighbors by 4.9 (Neighbor Mean: 2.1),Spatial Outlier
+20261223,AWS,959,959,TA_MIN,8.4,Differs from 5 nearest neighbors by 6.6 (Neighbor Mean: 1.8),Spatial Outlier
+20261223,AWS,961,961,TA_MIN,7.9,Differs from 5 nearest neighbors by 5.5 (Neighbor Mean: 2.6),Spatial Outlier
