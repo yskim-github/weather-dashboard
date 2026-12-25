@@ -1,0 +1,2 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20261225,AWS,415,415,TA_MIN,1.9,Differs from 5 nearest neighbors by 9.8 (Neighbor Mean: -7.7),Spatial Outlier
