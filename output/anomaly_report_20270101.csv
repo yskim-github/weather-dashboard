@@ -1,0 +1,18 @@
+﻿Date,Source,STN,Name,Variable,Value,Reason,Type
+20270101,RDA,539823A001,진도군 군내면,WS_AVG,19.9,"Exceeds 3.5 Sigma (Mean: 3.5, Std: 2.1)",Statistical Outlier
+20270101,RDA,548912A001,고흥군 풍양면,HM_AVG,0.1,Differs from 5 nearest neighbors by 66.9 (Neighbor Mean: 67.0),Spatial Outlier
+20270101,RDA,542805A001,구례군 구례읍,HM_AVG,3.2,Differs from 5 nearest neighbors by 54.5 (Neighbor Mean: 57.7),Spatial Outlier
+20270101,RDA,536824B002,해남군 옥천면,HM_AVG,11.5,Differs from 5 nearest neighbors by 62.0 (Neighbor Mean: 73.5),Spatial Outlier
+20270101,RDA,546804B001,보성군 보성읍,HM_AVG,77.5,Differs from 5 nearest neighbors by 21.9 (Neighbor Mean: 55.6),Spatial Outlier
+20270101,RDA,052546F018,사천시 송포동,HM_AVG,19.0,Differs from 5 nearest neighbors by 20.1 (Neighbor Mean: 39.1),Spatial Outlier
+20270101,RDA,487915A001,포천시 신북면,SI_DAY,0.0,Differs from 5 nearest neighbors by 11.8 (Neighbor Mean: 11.8),Spatial Outlier
+20270101,RDA,232941E001,평창군 진부면,SI_DAY,2.05,Differs from 5 nearest neighbors by 8.4 (Neighbor Mean: 10.4),Spatial Outlier
+20270101,RDA,027486F033,충주시 안림동,SI_DAY,2.19,Differs from 5 nearest neighbors by 7.8 (Neighbor Mean: 10.0),Spatial Outlier
+20270101,RDA,032528A001,공주시 우성면,SI_DAY,19.79,Differs from 5 nearest neighbors by 10.4 (Neighbor Mean: 9.4),Spatial Outlier
+20270101,RDA,355831A001,보령시 주교면,SI_DAY,0.0,Differs from 5 nearest neighbors by 11.3 (Neighbor Mean: 11.3),Spatial Outlier
+20270101,RDA,330846A001,천안시 목천읍,SI_DAY,4.51,Differs from 5 nearest neighbors by 8.0 (Neighbor Mean: 12.5),Spatial Outlier
+20270101,RDA,621100A001,김해시 전하동,SI_DAY,28.3,Differs from 5 nearest neighbors by 16.4 (Neighbor Mean: 11.9),Spatial Outlier
+20270101,RDA,670807A001,거창군 거창읍,SI_DAY,4.53,Differs from 5 nearest neighbors by 7.8 (Neighbor Mean: 12.4),Spatial Outlier
+20270101,RDA,597803A001,장수군 장수읍,SS_DAY,1.7666666666666666,Differs from 5 nearest neighbors by 6.0 (Neighbor Mean: 7.7),Spatial Outlier
+20270101,RDA,520892A001,나주시 공산면,SS_DAY,5.816666666666666,Differs from 5 nearest neighbors by 4.8 (Neighbor Mean: 1.1),Spatial Outlier
+20270101,RDA,535873B003,나주시 산포면,RN_DAY,492.0,Differs from 5 nearest neighbors by 489.2 (Neighbor Mean: 2.8),Spatial Outlier
